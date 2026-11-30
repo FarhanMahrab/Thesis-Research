@@ -1,0 +1,17 @@
+# Python 3.11. Install PyTorch with CUDA first, from https://pytorch.org/get-started/locally/
+# (the thesis used PyTorch 2.15 with CUDA on an RTX 3060, 12 GB), then:
+#   pip install -r requirements.txt
+torch
+torchvision
+ultralytics==8.4.208
+timm
+xgboost
+scikit-learn
+scipy
+pandas
+numpy
+opencv-python
+pillow
+imagehash
+matplotlib
+pyarrow        # only for messidor2_from_hf.py
